@@ -1,0 +1,44 @@
+# Truth Weaver Audio Processing Pipeline Requirements
+# Python 3.10+ required
+
+# Core Audio Processing
+librosa==0.10.1
+soundfile==0.12.1
+pydub==0.25.1
+pyloudnorm==0.1.1
+
+# Scientific Computing
+numpy==1.24.3
+scipy==1.11.4
+pandas==2.1.4
+
+# Deep Learning & ASR
+torch==2.1.2
+torchaudio==2.1.2
+transformers==4.36.2
+openai-whisper==20231117
+speechbrain==0.5.16
+
+# Parameter-Efficient Fine-Tuning
+peft==0.7.1
+accelerate==0.25.0
+
+# LLM Inference
+vllm==0.2.7
+outlines==0.0.36
+
+# Data Validation
+pydantic==2.5.3
+
+# Utilities
+tqdm==4.66.1
+python-dotenv==1.0.0
+
+# Optional: For enhanced audio processing
+noisereduce==3.0.0
+webrtcvad==2.0.10
+
+# For development and debugging
+ipython==8.18.1
+jupyter==1.0.0
+matplotlib==3.8.2
